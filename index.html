@@ -88,6 +88,11 @@ h2{font-size:clamp(44px,4.05vw,72px);letter-spacing:-.043em;line-height:1.05}
 #credentials .split+.split{margin-top:65px}
 footer{background:var(--dark);color:#f8f6ed;padding:72px 0 30px}
 footer h2,footer .back{color:inherit}
+.history{margin-top:8px;font-size:14px;color:#52635f}
+.network{display:flex;width:fit-content;align-items:center;gap:9px;margin-top:23px;color:#f8f6ed}
+.network:hover{text-decoration:underline;text-underline-offset:5px}
+.network svg{width:17px;height:17px}
+.network b{font:700 15px/19px Arial;width:19px;border-radius:2px;color:var(--dark);background:#f8f6ed;text-align:center}
 footer .label{color:#e3c18c;margin-bottom:21px}
 footer p{font-size:18px;max-width:36em;margin-top:20px;color:#e0e7de}
 .contact-link{display:inline-flex;gap:20px;align-items:center;font:normal clamp(30px,3.6vw,62px) var(--serif);letter-spacing:-.028em;border-bottom:1px solid #b99c68;margin-top:26px}
@@ -134,7 +139,7 @@ header,.plate,.actions,.filters,.symbol,.plus,.end,.skip,.back,.contact-link svg
 .hero,.band,footer,#experience,#credentials{background:white;color:inherit;padding:0;border:0}
 .intro{padding:0}.label{font-size:8pt;letter-spacing:.08em}
 h1{font-size:28pt;margin:6pt 0;line-height:1.08}h1 span{display:inline}.lead{font-size:10pt;line-height:1.4;max-width:none}
-h2{font-size:17pt;margin:13pt 0 5pt}.section-head{margin:0}.entry,.lines>div,.split{break-inside:avoid}
+.lines dd.history{display:block;margin-top:2pt}h2{font-size:17pt;margin:13pt 0 5pt}.section-head{margin:0}.entry,.lines>div,.split{break-inside:avoid}
 .toggle{padding:10pt 0 4pt}.title,.lines dt{font:700 11pt/1.3 Arial,sans-serif;letter-spacing:0;margin:0}
 .place,.place span,.toggle .date,.date,.lines dd{display:inline;font-size:9pt;line-height:1.3;max-width:none}
 .place:before,.place span:before,.toggle .date:before{content:" · "}
@@ -180,7 +185,7 @@ h2{font-size:17pt;margin:13pt 0 5pt}.section-head{margin:0}.entry,.lines>div,.sp
 <p class="label">University of Minnesota Twin Cities</p>
 <h1 id="name">Christopher A. <span>Cruz-Akre</span></h1>
 <p class="lead">I’m a biochemistry student researching traumatic brain injury in the Walter Low Lab. I also observe surgery at M Health Fairview and coach athletes in strength and mobility.</p>
-<p class="print-only">Minneapolis, MN &nbsp; · &nbsp; cruza012@umn.edu</p>
+<p class="print-only">Minneapolis, MN &nbsp; · &nbsp; cruza012@umn.edu &nbsp; · &nbsp; linkedin.com/in/christopher-cruz-akre</p>
 <div class="actions">
 <a class="btn primary" href="#experience">View experience <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a>
 <a class="email" href="mailto:cruza012@umn.edu"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Get in touch</a>
@@ -213,15 +218,16 @@ h2{font-size:17pt;margin:13pt 0 5pt}.section-head{margin:0}.entry,.lines>div,.sp
 <button aria-pressed="true">All</button><button aria-pressed="false">Research</button><button aria-pressed="false">Clinical</button><button aria-pressed="false">Coaching</button>
 </div>
 </div>
+<!-- Profile source: https://www.linkedin.com/in/christopher-cruz-akre. Keep portfolio-only items when the profile omits them. -->
 <div id="entries">
 <article class="entry" data-group="Research">
 <h3><button class="toggle" aria-expanded="false" aria-controls="job0">
 <span class="symbol"><svg aria-hidden="true"><use href="#lab"/></svg></span>
-<span class="title">Research Assistant</span>
+<span class="title">Undergraduate Research Assistant</span>
 <span class="place">Walter Low Lab<span>Department of Neurosurgery, UMN</span></span>
 <span class="date">Sep 2026 – Present</span><span class="plus" aria-hidden="true"></span>
 </button></h3>
-<p class="detail" id="job0" hidden>I support a study of exosomes from brain organoids in a mouse model of traumatic brain injury. I maintain mammalian cell cultures, prepare media, count and preserve cells, and train in mouse surgical procedures under supervision.</p>
+<p class="detail" id="job0" hidden>I use light microscopy to compare injured and healthy mouse cortex. I count cells labeled with MAP2, GFAP and Iba1 to study how the mix of neurons, astrocytes and microglia differs at the injury site. Our lab is investigating whether exosomes from human brain organoids can support tissue repair.</p>
 </article>
 <article class="entry" data-group="Clinical">
 <h3><button class="toggle" aria-expanded="false" aria-controls="job1">
@@ -239,7 +245,7 @@ h2{font-size:17pt;margin:13pt 0 5pt}.section-head{margin:0}.entry,.lines>div,.sp
 <span class="place">Medina Golf &amp; Country Club<span>Medina, MN</span></span>
 <span class="date">Aug 2025 – Present</span><span class="plus" aria-hidden="true"></span>
 </button></h3>
-<p class="detail" id="job2" hidden>I assess how athletes move and build strength and mobility programs around their sport and training schedule. I adapt exercises based on their feedback and translate nutrition assessments into practical recommendations.</p>
+<p class="detail" id="job2" hidden>I coach clients one-on-one and lead group sports performance and HYROX sessions. I use movement assessments to plan strength and mobility work, adapt exercises for different ability levels and help clients fit nutrition recommendations into their training schedules.</p>
 </article>
 <article class="entry" data-group="Research">
 <h3><button class="toggle" aria-expanded="false" aria-controls="job3">
@@ -248,13 +254,13 @@ h2{font-size:17pt;margin:13pt 0 5pt}.section-head{margin:0}.entry,.lines>div,.sp
 <span class="place">Cargill Center for Microbial and Plant Genomics<span>University of Minnesota</span></span>
 <span class="date">Mar 2026 – Sep 2026</span><span class="plus" aria-hidden="true"></span>
 </button></h3>
-<p class="detail" id="job3" hidden>In Dr. Feng Zhang’s group, I purified DNA, amplified target sequences by PCR and analyzed the fragments with gel electrophoresis. I also tracked microbial growth by measuring optical density and recorded results for the team.</p>
+<p class="detail" id="job3" hidden>In Dr. Feng Zhang’s lab, I prepared microbial cultures and tracked their growth. I purified DNA, used PCR and agarose gel electrophoresis to analyze it, assisted with ligation and documented experimental conditions for the team.</p>
 </article>
 <article class="entry" data-group="Coaching">
 <h3><button class="toggle" aria-expanded="false" aria-controls="job4">
 <span class="symbol"><svg aria-hidden="true"><use href="#sport"/></svg></span>
 <span class="title">Personal Trainer</span>
-<span class="place">ECA<span>Shoreline, WA</span></span>
+<span class="place">Emerald City Athletics<span>Shoreline, WA</span></span>
 <span class="date">Dec 2024 – Aug 2025</span><span class="plus" aria-hidden="true"></span>
 </button></h3>
 <p class="detail" id="job4" hidden>I coached more than 35 clients each week in individual sessions lasting 30 to 60 minutes. My clients ranged from 17 to 62 years old. I taught them how to adjust their technique, built fitness and nutrition plans, and followed up between sessions.</p>
@@ -276,7 +282,7 @@ h2{font-size:17pt;margin:13pt 0 5pt}.section-head{margin:0}.entry,.lines>div,.sp
 <h2 id="credentials-title">Certifications</h2>
 <dl class="lines">
 <div><dt>American Red Cross</dt><dd>CPR/AED</dd></div>
-<div><dt>National Academy of Sports Medicine</dt><dd>Certified Personal Trainer (CPT), Corrective Exercise Specialist (CES), Nutrition Coach, Sports Nutrition Coach and CPR</dd></div>
+<div><dt>National Academy of Sports Medicine</dt><dd>Corrective Exercise Specialist (CES), Nutrition Coach, Sports Nutrition Coach and Metabolic Makeover</dd><dd class="history">Previous certifications · Personal Trainer (CPT) and CPR, November 2024 – November 2026</dd></div>
 <div><dt>Microsoft Office</dt><dd>Microsoft Word and PowerPoint certifications</dd></div>
 </dl>
 </div>
@@ -302,8 +308,9 @@ h2{font-size:17pt;margin:13pt 0 5pt}.section-head{margin:0}.entry,.lines>div,.sp
 <div class="wrap">
 <div class="label">Contact</div>
 <h2>Get in touch</h2>
-<p>I’m looking for opportunities in patient care and rehabilitation in the Twin Cities. I’m open to overnight shifts and willing to complete medication aide training.</p>
+<p>I’m looking for part-time work as a patient care technician or rehabilitation aide in the Twin Cities. I’m open to overnight shifts and willing to complete medication aide training.</p>
 <a class="contact-link" href="mailto:cruza012@umn.edu">cruza012@umn.edu <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M6 4h14v14"/></svg></a>
+<a class="network" href="https://www.linkedin.com/in/christopher-cruz-akre" target="_blank" rel="noopener noreferrer" aria-label="Christopher Cruz-Akre on LinkedIn (opens in a new tab)"><b aria-hidden="true">in</b>LinkedIn<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M7 5h12v12"/></svg></a>
 <div class="end">
 <span>Christopher A. Cruz-Akre</span>
 <span class="location"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg>Minneapolis, MN</span>
