@@ -151,3 +151,20 @@ header,footer,.skip,.sheet .cv{display:none!important}
 .place{margin:0}.place span{display:inline}.place span:before{content:", "}
 .sheet .detail,.sheet .history{margin-top:2pt}.date,.history{font-size:9pt;padding:1pt 0 0}
 }
+
+/* Tablet and phone layouts for the page heroes and the home page figures */
+@media(max-width:1020px){
+.inner .sky{position:relative;inset:auto;opacity:1;min-height:230px;align-self:end}
+.inner .plate{grid-column:2;grid-row:1/3}
+.home .sky p{left:-20px;right:-20px;font-size:16px}
+}
+@media(max-width:860px){
+.gods{flex-direction:row;flex-wrap:wrap}
+.god,.gods .god:first-child{flex:1 1 30%!important;height:350px}
+}
+@media(max-width:640px){
+.inner .plate{grid-column:auto;grid-row:auto}
+.god,.gods .god:first-child{flex:1 1 45%!important;height:270px}
+.god:last-child{height:350px}
+.god>span{padding:12px 13px;font-size:21px}
+}
