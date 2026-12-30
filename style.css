@@ -85,7 +85,7 @@ h3{font-weight:600;font-size:25px;line-height:1.18}
 .myelin .on{fill:var(--crimson);stroke:var(--crimson)}
 .signal{fill:var(--crimson);stroke:#fff;stroke-width:3}
 .spark{fill:#fff;stroke:var(--deep);stroke-width:2}
-.branch path{stroke:var(--crimson);stroke-width:3;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .45s ease-out}
+.branch path{stroke:var(--crimson);stroke-linecap:butt;stroke-width:3;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .45s ease-out}
 .branch .bulb{fill:var(--crimson);transform:scale(0);transform-box:fill-box;transform-origin:center;transition:transform .35s .3s cubic-bezier(.3,1.6,.5,1)}
 .branch .cup{stroke-width:4;opacity:0;transition:opacity .3s .4s}
 .branch.on path{stroke-dashoffset:0}
