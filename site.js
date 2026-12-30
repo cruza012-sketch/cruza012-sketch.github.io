@@ -15,13 +15,14 @@ for(const img of $$('.logo img')){
 }
 
 // Constellations: name, right ascension (hours), declination (degrees). "a-b" pairs are the lines.
+// Julius Schiller's star atlas of 1627 gave these constellations Christian names.
 const SKY={
-ophiuchus:['Rasalhague 17.58 12.56,k 16.96 9.38,Yed_Prior 16.24 -3.69,e 16.3 -4.69,z 16.62 -10.57,Sabik 17.17 -15.72,n 17.98 -9.77,Cebalrai 17.72 4.57,Unukalhai 15.74 6.43,sb 15.77 15.42,sg 15.94 15.66,sk 15.81 18.14,sd 15.58 10.54,se 15.85 4.48,sm 15.83 -3.43,sx 17.63 -15.4,sh 18.36 -2.9,Alya 18.94 4.2','Rasalhague-k k-Yed_Prior Yed_Prior-e e-z z-Sabik Sabik-Cebalrai Cebalrai-Rasalhague Yed_Prior-sm sm-se se-Unukalhai Unukalhai-sd sd-sb sb-sk sk-sg sg-sb Sabik-sx sx-n n-sh sh-Alya'],
-draco:['Eltanin 17.94 51.49,Rastaban 17.51 52.3,n 17.54 55.18,x 17.89 56.87,Altais 19.21 67.66,e 19.8 70.27,c 18.35 72.73,z 17.15 65.71,h 16.4 61.51,t 16.03 58.57,Edasich 15.42 58.97,Thuban 14.07 64.38,k 12.56 69.79,l 11.52 69.33','Eltanin-Rastaban Rastaban-n n-x x-Eltanin x-Altais Altais-e e-c c-z z-h h-t t-Edasich Edasich-Thuban Thuban-k k-l'],
-centaurus:['Rigil_Kentaurus 14.66 -60.83,Hadar 14.06 -60.37,e 13.66 -53.47,z 13.93 -47.29,h 14.59 -42.16,Menkent 14.11 -36.37,n 13.83 -41.69,i 13.34 -36.71,Muhlifain 12.69 -48.96,d 12.14 -50.72,l 11.6 -63.02','Rigil_Kentaurus-Hadar Hadar-e e-z z-n n-h n-Menkent n-i e-Muhlifain Muhlifain-d d-l'],
+cygnus:['Deneb 20.69 45.28,Sadr 20.37 40.26,Albireo 19.51 27.96,Aljanah 20.77 33.97,Fawaris 19.75 45.13,h 19.94 35.08','Deneb-Sadr Sadr-h h-Albireo Fawaris-Sadr Sadr-Aljanah'],
+auriga:['Capella 5.28 46,Menkalinan 5.99 44.95,Mahasim 6 37.21,Elnath 5.44 28.61,Hassaleh 4.95 33.17,h 5.11 41.23,Almaaz 5.03 43.82','Capella-Menkalinan Menkalinan-Mahasim Mahasim-Elnath Elnath-Hassaleh Hassaleh-h h-Almaaz Almaaz-Capella'],
+perseus:['Mirfak 3.41 49.86,g 3.08 53.51,Miram 2.85 55.9,d 3.72 47.79,e 3.96 40.01,Menkib 3.98 35.79,z 3.9 31.88,Misam 3.16 44.86,Algol 3.14 40.96,r 3.09 38.84','Miram-g g-Mirfak Mirfak-d d-e e-Menkib Menkib-z Mirfak-Misam Misam-Algol Algol-r'],
+pegasus:['Markab 23.08 15.21,Scheat 23.06 28.08,Algenib 24.22 15.18,Alpheratz 24.14 29.09,Homam 22.69 10.83,Biham 22.17 6.2,Enif 21.74 9.88,Matar 22.72 30.22,Sadalbari 22.83 24.6,i 22.12 25.35','Markab-Scheat Scheat-Alpheratz Alpheratz-Algenib Algenib-Markab Markab-Homam Homam-Biham Biham-Enif Scheat-Matar Scheat-Sadalbari Sadalbari-i'],
 corona:['t 15.55 31.36,Nusakan 15.46 29.11,Alphecca 15.58 26.71,g 15.71 26.3,d 15.83 26.07,e 15.96 26.88,i 16.02 29.85','t-Nusakan Nusakan-Alphecca Alphecca-g g-d d-e e-i'],
-hercules:['Rasalgethi 17.24 14.39,Kornephoros 16.5 21.49,Sarin 17.25 24.84,e 17.01 30.93,z 16.69 31.6,h 16.72 38.92,p 17.25 36.81,g 16.37 19.15,t 17.94 37.25,i 17.66 46.01,u 16.33 46.31,s 16.57 42.44,m 17.77 27.72,x 17.96 29.25','Rasalgethi-Kornephoros Rasalgethi-Sarin Kornephoros-g Kornephoros-z Sarin-e z-e z-h e-p p-h p-t t-i h-s s-u Sarin-m m-x'],
-lyra:['Vega 18.62 38.78,e 18.74 39.67,z 18.75 37.61,d 18.91 36.9,Sulafat 18.98 32.69,Sheliak 18.83 33.36','Vega-e e-z z-Vega z-d d-Sulafat Sulafat-Sheliak Sheliak-z']};
+hercules:['Rasalgethi 17.24 14.39,Kornephoros 16.5 21.49,Sarin 17.25 24.84,e 17.01 30.93,z 16.69 31.6,h 16.72 38.92,p 17.25 36.81,g 16.37 19.15,t 17.94 37.25,i 17.66 46.01,u 16.33 46.31,s 16.57 42.44,m 17.77 27.72,x 17.96 29.25','Rasalgethi-Kornephoros Rasalgethi-Sarin Kornephoros-g Kornephoros-z Sarin-e z-e z-h e-p p-h p-t t-i h-s s-u Sarin-m m-x']};
 const cv=$('.hero canvas');
 if(cv){
   const [st,ln]=SKY[cv.dataset.sky], raw=st.split(',').map(s=>{const [n,r,d]=s.split(' ');return{n,r:+r,d:+d}});
@@ -31,6 +32,10 @@ if(cv){
     s.x=-Math.cos(d)*Math.sin(a)/c; s.y=-(Math.cos(d0)*Math.sin(d)-Math.sin(d0)*Math.cos(d)*Math.cos(a))/c;
   }
   const by=Object.fromEntries(raw.map(s=>[s.n,s])), lines=ln.split(' ').map(p=>p.split('-').map(n=>by[n]));
+  if(by.Deneb){ // turn the Northern Cross upright, as it sets on December evenings
+    const r=Math.atan2(by.Albireo.x-by.Deneb.x,by.Albireo.y-by.Deneb.y),c=Math.cos(r),n=Math.sin(r);
+    for(const s of raw)[s.x,s.y]=[s.x*c-s.y*n,s.x*n+s.y*c];
+  }
   let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
   const dust=Array.from({length:150},()=>({x:rnd(),y:rnd(),r:.4+rnd()*.9,p:rnd()*6.3,z:.3+rnd()}));
   const g=cv.getContext('2d'), hero=cv.parentElement;
@@ -39,7 +44,7 @@ if(cv){
     const q=Math.min(devicePixelRatio||1,2), h=cv.getBoundingClientRect(), b=$('.sky').getBoundingClientRect();
     W=h.width;H=h.height;cv.width=W*q;cv.height=H*q;g.setTransform(q,0,0,q,0,0);
     const X=raw.map(s=>s.x),Y=raw.map(s=>s.y),x0=Math.min(...X),x1=Math.max(...X),y0=Math.min(...Y),y1=Math.max(...Y);
-    const bw=b.width-44,bh=b.height-84,k=Math.min(bw/(x1-x0),bh/(y1-y0));
+    const bw=b.width-44,bh=b.height-112,k=Math.min(bw/(x1-x0),bh/(y1-y0));
     for(const s of raw){s.X=b.left-h.left+b.width/2+(s.x-(x0+x1)/2)*k;s.Y=b.top-h.top+20+bh/2+(s.y-(y0+y1)/2)*k}
     if(still)draw(1e9);
   }
@@ -65,20 +70,22 @@ if(cv){
   if(!still)new IntersectionObserver(([e])=>{const was=on&&loop.go;on=e.isIntersecting;loop.go=1;if(on&&!was)requestAnimationFrame(loop)}).observe(hero);
 }
 
-// Experience: a serpent climbs down the staff as you read, and the filters.
+// Experience: a grapevine (John 15:5) grows down its post as you read, and the filters.
 const trail=$('.trail');
 if(trail){
-  const svg=$('svg',trail),snake=$('.snake',svg),head=$('.head',svg);let len=0;
+  const svg=$('svg',trail),vine=$('.vine',svg),leaves=$('.leaves',svg);let len=0;
+  const LEAF='<path d="M0 0C3-9 9-13 13-8 18-12 23-6 20-1 25 3 18 10 13 7 9 13 1 9 0 0Z"/>';
+  const GRAPES='<path d="M0 0 11 3" stroke="#a51c30" stroke-width="2"/>'+[[4,7],[11,7],[18,7],[7.5,13],[14.5,13],[11,19]].map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="3.7"/>').join('');
   const move=()=>{
-    const b=trail.getBoundingClientRect(),p=still?1:Math.min(1,Math.max(.03,(innerHeight*.62-b.top)/b.height)),l=len*p;
-    snake.style.strokeDasharray=l+' '+(len+20);
-    const a=snake.getPointAtLength(l),c=snake.getPointAtLength(Math.max(0,l-3));
-    head.setAttribute('transform','translate('+a.x+' '+a.y+') rotate('+Math.atan2(a.y-c.y,a.x-c.x)*180/Math.PI+')');
+    const b=trail.getBoundingClientRect(),p=still?1:Math.min(1,Math.max(.03,(innerHeight*.62-b.top)/b.height)),l=len*p,tip=vine.getPointAtLength(l).y;
+    vine.style.strokeDasharray=l+' '+(len+20);
+    for(const g of $$('.leaf',leaves))g.classList.toggle('on',g.dataset.y<=tip);
   };
   const build=()=>{
-    const h=trail.offsetHeight-14;let d='M32 0';
+    const h=trail.offsetHeight-14;let d='M32 0',out='';
     for(let y=2;y<=h;y+=2)d+='L'+(32+19*Math.min(1,y/40)*Math.sin(y*Math.PI/60)).toFixed(1)+' '+y;
-    snake.setAttribute('d',d);len=snake.getTotalLength();
+    for(let y=90,i=1,s=-1;y<h-20;y+=60,i++,s=-s)out+='<g transform="translate('+(32+19*s)+' '+y+') scale('+s+' 1)"><g class="leaf" data-y="'+y+'">'+(i%3?LEAF:GRAPES)+'</g></g>';
+    vine.setAttribute('d',d);len=vine.getTotalLength();leaves.innerHTML=out;
     $$('.staff',svg).forEach(s=>s.setAttribute('d','M32 0V'+trail.offsetHeight));move();
   };
   new ResizeObserver(build).observe(trail);build();
